@@ -1,0 +1,13 @@
+ also add new feature : screenshot-render
+
+  basically it will take screen shot silently and quitely ,  every .5 second to
+  any second
+  user will decide
+  like minimum .5 maximum 200/300 etc
+  if user select 1 seconds , then it will take screenshot every 1 soconds and send
+   back to controller
+
+  controller will have browser where he can see this like video ,
+keep all other thing intact. 
+remember about time complexity and super fast
+update progess intime. 

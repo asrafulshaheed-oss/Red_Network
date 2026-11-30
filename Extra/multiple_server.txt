@@ -1,0 +1,84 @@
+analyze the whole dir , read all files.
+
+you have done well, you need to add new feature: multiple server
+
+DEFAULT_IP = 'https://mxxxxxxxxxx40b.ts.net'
+but I want here 
+DEFAULT_IP1 = 'https://mxxxx34534xx40b.ts.net'
+DEFAULT_IP2 = 'https://mxxxaeaxxx40b.ts.net'
+DEFAULT_IP3 = 'https://mxawrfawxxx40b.ts.net'
+DEFAULT_IP4 = 'https://msdfvsdxx40b.ts.net'
+DEFAULT_IP5 = 'https://mxxxxx23xx40b.ts.net'
+
+# here ip address can be filled manually or controller will fill them 
+# by default there will be only one server, rest of them will be empty 
+# client will try its best to connect persistently and consistently with all filled ip address. not empty one 
+
+I mean I can add up to 5 different default ip or server, not more
+and all ip can get access to client at same time, 
+all controller can do all features
+all controller can do only specific feature at same time . 
+just for example all ip can use upex features at same time , 
+can screenshare , can upload ,download, running command , shell feature using at same  time
+it should not be linear , instead it should be 100% parallel
+
+now any controller has ability to add and remove another server, except their own server ip . 
+
+like : 
+controller>server add --https / tcp / http  <server ip> <server port> # server port only necessary for tcp port, because client.py can automatically handle https and http port , 
+for example : 
+controller>server add --tcp  <server ip> <server port>
+but for https and http : 
+controller>server add --https  <server ip> 
+controller>server add --http  <server ip> 
+
+also if it has already 5 default ip address , it can't accept new , 
+it will show output , all 5 ip address filled
+also it won't accept same ip that already listed
+
+also controller can remove server. 
+controller>server remove --https  <server ip> 
+controller>server remove --http  <server ip> 
+controller>server remove --tcp  <server ip> 
+
+no need to write about port , if ip matched , then it will be removed, 
+
+also if it has only 1 default ip address , it can't remove  , 
+it will show output , only 1 ip remain
+also it won't remove  same ip that controller> using,
+like there are two controller a and b 
+a can't remove its own ip , mean ip a can't be removed ,
+a can only remove ip of b , 
+vice versa for b 
+
+connections network should be super fast as possible 
+it is already fast btw , but in new features all servers will get super fast connections like previously one server get, all controller can access and controll in same time, it should not be linear , instead it should be 100% parallel
+
+you have make this features fast , super fast , reliable , smooth
+you should use advanced algorithm , time complexity concepts , competetive programming concepts . 
+you can do online deepresearch for better fast coding for this 
+
+
+it should support cross platforms. 
+any linux distros ( rpm , deb , pacman , arch , ubuntu , fedora whatever, any linux distros in the world ) , 
+any linux servers ( ubuntu , red hat based like centos , any linux based server ) 
+android 9 to 17 or latest 
+ios latest 
+mac latest 
+windows 10 , 11  ( latest ) 
+
+you can do online deepresearch for better improving time-complexity while making it best , more capable , more performanced versions for cross platforms. 
+
+also you can check : backup folder  ( present version of client.py and controller.py , I keep them there )
+also project-previous 
+
+don't change or edit in backup and project-previous, just read only if you need .
+and follow previous rules of updating progress , al least every 5 inutes 
+
+feel free to ask ,  if you have any questions or want to know what user may like more . 
+I just want to improve time complexity, to make them more fast  for both controller.py and client.py  without breaking any features , or any functionality ,and any systems 
+all features , all functionality ,and all systems should be intact like previous but only changes happen in them just to improve time complexity , more performatives
+
+before giving me final , double check for bugs and any possible issues , 
+double check if you mistakenly break any features , systems or functionality.
+make everything perfect

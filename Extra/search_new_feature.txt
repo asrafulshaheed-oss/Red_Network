@@ -1,0 +1,39 @@
+analyze the whole dir , read all files.
+
+you have done well, you need to add search.py 
+
+files location: /home/boss/Music/Search/search.py   and must read /home/boss/Music/Search/README.md
+into client.py  without breaking anything, or changing anything, 
+also modify controller.py little bit without breaking anything, or changing anything, 
+all features, super fast things should be intact , 
+keep everything intact as it is well tested just add search.py codes in client.py somewhere
+
+it's a new feature, it can search any text, any files , any folder in a moment, 
+
+in controller.py , command: 
+search "help" -t system 
+
+then it will search in whole system 
+
+search.py has any other features, you should blindly copy paste whole code of search.py  in client. 
+and in controller, add this features in a way that all features availble in search.py 
+can be used 
+
+also search.py is already has good time complexity , it is already superfast , 
+so you don't need to make search.py code faster, 
+also it is cross-platform supported. 
+
+for detailes : check please : /home/boss/Music/Search
+
+in /home/boss/Music/Search/      here you can only look , read and analyze , you can't do any edit or change, 
+
+also don't forget to update progress, 
+
+keep everything intact , just add where where it need to be added , just modify little bit , where it need to be modified, 
+
+before giving me final , double check for bugs and any possible issues , 
+double check if you mistakenly break any features , systems or functionality , or change any thing which I told you not 
+make everything perfect
+
+
+
