@@ -51,6 +51,8 @@ a can't remove its own ip , mean ip a can't be removed ,
 a can only remove ip of b , 
 vice versa for b 
 
+also add server list and server enable , disable features
+
 connections network should be super fast as possible 
 it is already fast btw , but in new features all servers will get super fast connections like previously one server get, all controller can access and controll in same time, it should not be linear , instead it should be 100% parallel
 
